@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Looker Studio Overlay Position Fix",
+  "version": "1.0",
+  "description": "Adjusts overlay position on Looker Studio",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://lookerstudio.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
